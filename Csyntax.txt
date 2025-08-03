@@ -1,0 +1,4 @@
+varible_declaration = <type> name; | <type> name = <expr>;
+type = char | short | int
+expr = number | ident | <expr> <bop> <expr>
+bop = + | - | * | /

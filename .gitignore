@@ -1,0 +1,4 @@
+./bin
+bfasm.txt
+*.s
+*.bf
